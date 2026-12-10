@@ -23,4 +23,4 @@ Most of my professional work lives in private repositories. What's here is perso
 - [Rust might be the best language to hand to an AI agent](https://stern9.dev/blog/rust-for-ai-agents)
 - [11,591 messages, 171 sessions: shipping FAIR.CR Wrapped 2026](https://stern9.dev/blog/fair-cr-wrapped-2026)
 
-[Résumé](https://stern9.dev/resume) · [Blog](https://stern9.dev/blog) · [LinkedIn](https://www.linkedin.com/in/stern9/) · [X](https://x.com/avramstern)
+[Résumé](https://stern9.dev/resume) · [Blog](https://stern9.dev/blog) · [LinkedIn](https://www.linkedin.com/in/stern9/)
